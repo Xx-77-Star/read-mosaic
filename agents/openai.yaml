@@ -1,0 +1,7 @@
+interface:
+  display_name: "马赛克文字辨读"
+  short_description: "分析截图里的马赛克文字，核对残留笔画、字距、标点和歧义"
+  default_prompt: "请用 $read-mosaic 分析这张图里被打码的文字，区分看得清的部分和推测，保留无法区分的标点。"
+
+policy:
+  allow_implicit_invocation: true
